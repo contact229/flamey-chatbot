@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "posts": [
+    {
+      "id": "2027-01-carbon-monoxide-safety",
+      "date": "2027-01-01",
+      "tag": "Safety",
+      "title": "Carbon monoxide: stay safe this winter",
+      "body": "Carbon monoxide has no colour or smell. Fit an audible CO alarm in every room with a gas boiler, fire or cooker, and test it monthly. Headaches, dizziness or nausea that ease when you go outside can be a warning sign. If you suspect CO, get into fresh air and call the gas emergency line on 0800 111 999. For a gas safety check, call Wrights Heating & Gas Services.",
+      "cta": {
+        "label": "Book a gas safety check",
+        "href": "tel:01920468674",
+        "note": "Call 01920 468674 or ask Flamey"
+      }
+    },
     {
       "id": "2026-12-frozen-condensate-pipe",
       "date": "2026-12-01",
